@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Personal Resume & Biodata Website
 
 A clean, responsive, multi-page personal website built using **HTML5**, **CSS3**, **JavaScript**, and **jQuery** for a college Web Technology laboratory assignment.
@@ -60,3 +61,7 @@ Assignment 1/
 ### Option 3: Vercel
 1. Install or run Vercel CLI (`npx vercel`).
 2. Run `npx vercel --prod` inside the `Assignment 1` directory and follow the login/project prompts.
+=======
+# portfolio
+A responsive, multi-page personal portfolio website built using HTML, CSS, JavaScript, and jQuery, showcasing my resume, biodata, technical skills, education, projects, and achievements through a clean and professional user interface.
+>>>>>>> ea43359fcc41ee9269d3bfde685c7954da4683cf
