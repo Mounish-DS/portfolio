@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mounish DS - Personal Website showcasing Resume, Projects, Technical Skills, and Biodata.">
+  <title>Mounish DS | Personal Portfolio, Resume &amp; Biodata</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- =========================================================
+       HEADER & NAVIGATION
+       ========================================================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Home">
+        <span class="brand-badge">MD</span>
+        <span class="brand-text">Mounish DS</span>
+      </a>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link active" aria-current="page">Home</a></li>
+          <li><a href="resume.html" class="nav-link">Resume</a></li>
+          <li><a href="biodata.html" class="nav-link">Biodata</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle dark mode" title="Toggle light/dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" id="nav-toggle" class="icon-btn nav-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Toggle navigation menu">
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       MAIN CONTENT
+       ========================================================= -->
+  <main id="main-content">
+    <!-- Hero / Personal Introduction Section -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            B.E. CSE Undergraduate &bull; Bangalore Institute of Technology
+          </span>
+
+          <h1 class="hero-title">Hello, I'm <span class="text-gradient">Mounish DS</span></h1>
+
+          <p class="hero-subtitle">
+            <strong id="role-rotator" class="role-highlight">Computer Science Engineering Student</strong>
+          </p>
+
+          <p class="hero-description">
+            Pursuing a Bachelor of Engineering in Computer Science &amp; Engineering at Bangalore Institute of Technology (VTU) with a 8.85 CGPA. I build responsive full-stack web applications, interactive visualizers, and AI-powered tools while actively practicing Data Structures &amp; Algorithms.
+          </p>
+
+          <div class="hero-actions">
+            <a href="resume.html" class="btn btn-primary">
+              View Full Resume
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="biodata.html" class="btn btn-secondary">Explore Biodata</a>
+          </div>
+
+          <ul class="hero-stats" aria-label="Quick Academic Highlights">
+            <li>
+              <span class="stat-value">8.85</span>
+              <span class="stat-label">Current CGPA</span>
+            </li>
+            <li>
+              <span class="stat-value">2024&ndash;2028</span>
+              <span class="stat-label">B.E. CSE Batch</span>
+            </li>
+            <li>
+              <span class="stat-value">Oracle &amp; Infosys</span>
+              <span class="stat-label">Certified</span>
+            </li>
+          </ul>
+        </div>
+
+        <figure class="hero-media">
+          <div class="profile-frame">
+            <img src="images/profile pic.jpeg" alt="Profile portrait of Mounish DS" class="profile-img" width="360" height="360">
+          </div>
+          <figcaption class="profile-caption">
+            Bengaluru, Karnataka, India &bull; LeetCode: MDS_4
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Interactive Quick Overview Tabs (jQuery Powered) -->
+    <section class="section section-alt" aria-labelledby="overview-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="overview-heading" class="section-title">Quick Overview</h2>
+          <p class="section-subtitle">Switch tabs below to preview my academic background, technical focus, and profile highlights.</p>
+        </div>
+
+        <div class="tabs-wrapper card">
+          <div class="tab-buttons" role="tablist" aria-label="Profile overview tabs">
+            <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="tab-about">About Me</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="tab-focus">Technical Focus</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="tab-facts">Quick Facts</button>
+          </div>
+
+          <div class="tab-panels">
+            <article id="tab-about" class="tab-panel active" role="tabpanel">
+              <h3>Building Practical Web &amp; AI Solutions</h3>
+              <p>
+                I am a Computer Science &amp; Engineering undergraduate at Bangalore Institute of Technology (affiliated to VTU; NBA &amp; NAAC A+ Accredited). I enjoy building clean, user-friendly interfaces and full-stack platforms—ranging from AI-assisted mental wellness tools like <strong>Neurolens AI</strong> to interactive educational tools like <strong>TraceAlgo</strong>.
+              </p>
+              <p>
+                I also enjoy participating in hackathons such as NMIT SparkLab Designathon and Hack4Future, and continuously sharpen my problem-solving skills on LeetCode (<code>MDS_4</code>).
+              </p>
+            </article>
+
+            <article id="tab-focus" class="tab-panel" role="tabpanel" hidden>
+              <h3>Core Capabilities</h3>
+              <ul class="feature-list">
+                <li><strong>Programming &amp; CS Core:</strong> Java, Python, C, SQL, Data Structures &amp; Algorithms, OOP, DBMS, Computer Networks, and Operating Systems.</li>
+                <li><strong>Web &amp; Databases:</strong> HTML, CSS, React, REST APIs, API Integration, MySQL, and Firestore.</li>
+                <li><strong>Data &amp; Generative AI:</strong> NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn, and Oracle Certified Generative AI concepts.</li>
+              </ul>
+            </article>
+
+            <article id="tab-facts" class="tab-panel" role="tabpanel" hidden>
+              <h3>At a Glance</h3>
+              <ul class="feature-list">
+                <li><strong>Location:</strong> Bengaluru, Karnataka, India</li>
+                <li><strong>Languages Known:</strong> Kannada, English, Telugu</li>
+                <li><strong>Hobbies:</strong> Watching movies, playing cricket, and playing badminton</li>
+                <li><strong>Profiles:</strong> <a href="https://github.com/Mounish-DS" target="_blank" rel="noopener noreferrer">GitHub (Mounish-DS)</a> &bull; <a href="https://www.linkedin.com/in/mounishds" target="_blank" rel="noopener noreferrer">LinkedIn (mounishds)</a></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Navigation Cards to Resume & Biodata -->
+    <section class="section" aria-labelledby="explore-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="explore-heading" class="section-title">Explore My Profile</h2>
+          <p class="section-subtitle">Navigate directly to my resume credentials, projects, and personal biodata.</p>
+        </div>
+
+        <div class="cards-grid cards-grid-3">
+          <article class="card explore-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
+            </div>
+            <h3>Resume &amp; Projects</h3>
+            <p>Inspect my education at BIT, filterable technical skills, Neurolens AI &amp; TraceAlgo projects, hackathons, and certifications.</p>
+            <a href="resume.html" class="card-link">Go to Resume &rarr;</a>
+          </article>
+
+          <article class="card explore-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+            </div>
+            <h3>Personal Biodata</h3>
+            <p>View non-sensitive personal profile details, languages known (Kannada, English, Telugu), hobbies, and public contact links.</p>
+            <a href="biodata.html" class="card-link">Go to Biodata &rarr;</a>
+          </article>
+
+          <article class="card explore-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </div>
+            <h3>Connect With Me</h3>
+            <p>Copy my email address or send a message using the interactive inquiry form on the Biodata page.</p>
+            <a href="biodata.html#contact-form-section" class="card-link">Contact Me &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; <span id="current-year">2026</span> Mounish DS. Built with HTML5, CSS3, JavaScript &amp; jQuery.</p>
+      <nav aria-label="Footer Navigation">
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html">Biodata</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Scroll back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
